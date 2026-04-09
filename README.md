@@ -30,4 +30,4 @@
 ### I will be adding more branches to this project 
 ## - NOTE: app/version-basic branch will be just basic app
 ## - NOTE: Other branches i'm planning to develope this app to advance level so do check other branches to as i post
-## - NOTE: I will not merge anything in main branch as this is just practice application
+## - NOTE: There will be no main branch for this application
