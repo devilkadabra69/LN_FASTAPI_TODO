@@ -1,33 +1,63 @@
-## This project is only for learning the fastapi 
+# FastAPI Learning Project
 
-### Steps to setup this project
+This project is created **for learning FastAPI**.
 
-#### Step1: create python environment (venv)
-- make sure you are in the working directory (ex:- <BASE_PATH>/myproject/)
-```python
-    python -m venv venv
-```
-### Step2: activate python environment (venv)
-```shell
-    .\venv\Scripts\activate
-```
+---
 
-### Step3: install the dependency from requirements.txt
-```python
-    pip -r install requirements.txt
+## 🚀 Steps to Set Up the Project
+
+### **Step 1: Create the Python Virtual Environment (venv)**
+
+Make sure you are inside your project directory (e.g., `<BASE_PATH>/myproject/`):
+
+```bash
+python -m venv venv
 ```
 
-### Step4: create a db file with help of init_db.py
-```python
-    python init_db.py
+---
+
+### **Step 2: Activate the Virtual Environment**
+
+**Windows:**
+
+```bash
+.\venv\Scripts\activate
 ```
 
-### Step5: spin the fastapi server
-```shell
-    uvicorn main:app --host localhost --port 8000 --reload
+**macOS/Linux:**
+
+```bash
+source venv/bin/activate
 ```
 
-### I will be adding more branches to this project 
-## - NOTE: app/version-basic branch will be just basic app
-## - NOTE: Other branches i'm planning to develope this app to advance level so do check other branches to as i post
-## - NOTE: There will be no main branch for this application
+---
+
+### **Step 3: Install Dependencies from `requirements.txt`**
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### **Step 4: Initialize the Database**
+
+```bash
+python init_db.py
+```
+
+---
+
+### **Step 5: Run the FastAPI Server**
+
+```bash
+uvicorn main:app --host localhost --port 8000 --reload
+```
+
+---
+
+## 📌 Additional Notes
+
+* The **`app/version-basic`** branch contains the most basic version of the app.
+* Additional branches will be added as the application is developed to more advanced levels — keep an eye on them.
+* There will be **no `main` branch** for this repository.
